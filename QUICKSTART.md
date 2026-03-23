@@ -21,11 +21,10 @@ Press `Ctrl+A` then `Shift+Enter` to execute all cells.
 
 1. **Data Loading** - Reads CSV with 204,876 records
 2. **Data Cleaning** - Removes nulls, fills missing values
-3. **Feature Creation** - Creates 6 features from rainfall data
-4. **Model Training** - Trains Random Forest & Gradient Boosting
-5. **Visualization** - Generates 4-plot analysis
-6. **Predictions** - Makes 3 sample predictions
-7. **Summary** - Displays final results
+3. **Feature Creation** - Engineers 10 features from rainfall data
+4. **Outlier Removal** - IQR-based outlier filtering
+5. **Model Training** - Trains Gradient Boosting Regressor
+6. **Visualization** - Generates 3-plot analysis (Actual vs Predicted, Residuals, Feature Importance)
 
 ---
 
@@ -38,7 +37,7 @@ Press `Ctrl+A` then `Shift+Enter` to execute all cells.
 
 ## 🎯 Target
 
-- R² Score: **≥ 0.90** ✓
+- R² Score: **≥ 0.92** ✓
 - MAE: **< 150 mm**
 - RMSE: **< 200 mm**
 
@@ -52,7 +51,7 @@ Press `Ctrl+A` then `Shift+Enter` to execute all cells.
 | **MAE** | Average prediction error in mm |
 | **RMSE** | Root mean squared error (penalizes large errors) |
 | **Train/Test** | 80% for training, 20% for testing |
-| **Features** | Input variables used by model |
+| **Features** | 10 engineered input variables used by model |
 
 ---
 
