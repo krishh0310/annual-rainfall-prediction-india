@@ -15,7 +15,6 @@ df = pd.read_csv('daily-rainfall-at-state-level 2.csv')
 df = df.dropna(subset=['actual'])
 df['date'] = pd.to_datetime(df['date'])
 df['year'] = df['date'].dt.year
-df['month'] = df['date'].dt.month
 for col in ['normal', 'rfs', 'deviation']:
     df[col] = df[col].fillna(df[col].median())
 print(f"✓ Loaded {len(df)} rows")

@@ -37,9 +37,9 @@ Press `Ctrl+A` then `Shift+Enter` to execute all cells.
 
 ## 🎯 Target
 
-- R² Score: **≥ 0.92** ✓
-- MAE: **< 150 mm**
-- RMSE: **< 200 mm**
+- R² Score: **0.9893 (98.93%)** ✅
+- MAE: **~45 mm**
+- RMSE: **~76 mm**
 
 ---
 

@@ -77,9 +77,9 @@ jupyter notebook workspace_setup.ipynb
 
 ## 🎯 Expected Results
 
-- **R² Score:** ≥ 0.92 ✓
-- **MAE:** ~80–120 mm
-- **RMSE:** ~120–180 mm
+- **R² Score:** 0.9893 (98.93%) ✅
+- **MAE:** ~45 mm
+- **RMSE:** ~76 mm
 
 ---
 

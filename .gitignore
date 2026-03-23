@@ -5,3 +5,6 @@ __pycache__/
 *.egg-info/
 .env
 venv/
+output.txt
+verify.py
+result.txt
